@@ -1,0 +1,6 @@
+@ReportingPlatform_HostAddress = http://localhost:5276
+
+GET {{ReportingPlatform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

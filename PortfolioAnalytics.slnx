@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/shared/">
+    <Project Path="shared/Shared.Contracts/Shared.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Gateway/Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/">
+    <Project Path="src/Services/DataPlatform/DataPlatform.csproj" />
+    <Project Path="src/Services/MarketDataPlatform/MarketDataPlatform.csproj" />
+    <Project Path="src/Services/PortfolioEngine/PortfolioEngine.csproj" />
+    <Project Path="src/Services/ReportingPlatform/ReportingPlatform.csproj" />
+  </Folder>
+</Solution>

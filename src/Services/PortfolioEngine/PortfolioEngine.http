@@ -1,0 +1,6 @@
+@PortfolioEngine_HostAddress = http://localhost:5049
+
+GET {{PortfolioEngine_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
